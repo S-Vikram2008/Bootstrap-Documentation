@@ -1,0 +1,77 @@
+# Ex No. 7: Bootstrap – SweetSpot Online Sweet Shop
+
+Design a responsive webpage called **"SweetSpot – Online Sweet Shop"** for an online sweets business using HTML5 and the Bootstrap 5 CDN.
+
+The webpage must use the Bootstrap grid system, typography, images, and components. Include the following sections:
+
+### For screenshots of the website (For reference) view the readme.md file
+
+### 1. Navigation Bar
+- Create a responsive navigation bar with the brand name "SweetSpot".
+- Add navigation links such as Home, Our Sweets, Gift Boxes, Offers, and Checkout.
+- Ensure the navbar collapses on smaller screens.
+
+### 2. Promotional Carousel
+- Add a Bootstrap carousel containing three promotional slides.
+- Each slide must include an image, a heading, and a short promotional description.
+- Include previous and next controls and indicators.
+
+### 3. Sweet Categories
+- Create a section titled "Explore Our Sweets".
+- Add a Bootstrap button group containing categories such as All, Milk Sweets, Traditional Sweets, Dry Fruit Sweets, and Bengali Sweets.
+
+### 4. Sweet Products
+- Display at least six sweets using Bootstrap cards.
+- Each card must contain:
+  - Sweet image
+  - Sweet name
+  - Short description
+  - Price
+  - Rating badge
+  - Availability status
+  - Add to Cart button
+- Arrange the cards using the Bootstrap grid system.
+
+### 5. Sweet Menu and Shopping Cart
+- Create a responsive table displaying available sweets and their prices.
+- Add a shopping cart section using Bootstrap list groups.
+- Display sweet names, quantities, and the total amount.
+- Include an Apply Offer button.
+
+### 6. Gift Boxes
+- Create a section titled "Special Gift Boxes".
+- Display different gift box options using Bootstrap cards.
+- Include images, names, prices, and suitable badges such as "Recommended" or "Popular".
+
+### 7. Special Offers
+- Use Bootstrap dismissible alerts to display promotional messages.
+- Include offers such as discounts, free delivery, and bulk purchase discounts.
+
+### 8. SweetSpot Rewards
+- Create a rewards section displaying the customer's reward points.
+- Use Bootstrap progress bars to represent reward progress.
+- Display different membership levels such as Bronze, Silver, Gold, and Platinum.
+
+### 9. Checkout Form
+- Create a checkout form using Bootstrap form components.
+- Include the following fields:
+  - Customer Name
+  - Email Address
+  - Phone Number
+  - Quantity
+  - Delivery Address
+  - Sweet Selection
+  - Payment Method (UPI / Cash on Delivery)
+  - Terms and Conditions checkbox
+- Add Place Order and Reset buttons.
+- Include a Bootstrap spinner to represent the order processing state.
+
+### 10. Footer
+- Add a footer containing the business name, copyright information, contact email, and working hours.
+
+### General Requirements
+- Use the Bootstrap 5 CDN.
+- Use appropriate Bootstrap containers, rows, and columns.
+- Ensure the webpage is responsive across desktop, tablet, and mobile screens.
+- Use suitable Bootstrap utility classes for spacing, colors, alignment, and typography.
+- Maintain a consistent color theme and attractive layout throughout the webpage.
