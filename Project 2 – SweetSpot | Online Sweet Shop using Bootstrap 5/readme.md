@@ -63,7 +63,13 @@ Project 2 – SweetSpot | Online Sweet Shop using Bootstrap 5/
 ### 6. Checkout Form
 ![Checkout Form](screenshots/checkoutform.png)
 
-### 7. Footer
+### 7. Empty Field Error (Form Validation)
+![Empty Field Error](screenshots/emptyfield_Error.png)
+
+### 8. Corrected Form Validation and Submission
+![Corrected Form Validation and Submission](screenshots/Corrected_form_validation.png)
+
+### 9. Footer
 ![Footer](screenshots/footerpage.png)
 
 ## 🚀 How to Run
