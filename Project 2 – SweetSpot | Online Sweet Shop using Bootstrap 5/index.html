@@ -62,9 +62,9 @@
                 </div>
             </div>
             <div class="carousel-item">
-                <img src="https://thumbs.dreamstime.com/b/colorful-traditional-mithai-box-assorted-sweets-428167852.jpg?w=992" class="d-block" style="width: 100%;height: 700px;">
+                <img src="https://thumbs.dreamstime.com/b/colorful-traditional-mithai-box-assorted-sweets-428167852.jpg?w=992" alt="Gift boxes at $5.36 " class="d-block" style="width: 100%;height: 700px;">
                 <div class="carousel-caption">
-                    <p class="lead">Special Gift Boxes Starting at Rs. 499.</p>
+                    <p class="lead">Special Gift Boxes Starting at $5.36.</p>
                 </div>
             </div>
         </div>
@@ -210,10 +210,10 @@
             </div>
         </div>
     </div>
-	<br>
+    <br>
     <button type="button" class="btn btn-warning mx-auto d-block"><span class="spinner-border spinner-border-sm"></span> Loading more Sweets</button>
     <br>
-	<br>
+    <br>
 <div class="container-fluid">
     <h4>Available Sweets</h4>
     <br>
@@ -383,11 +383,13 @@
                     <div class="row">
                         <div class="col-12 col-md-6">
                             <label class="form-label" for="name">Full Name</label>
-                            <input type="text" id="name" class="form-control mb-3" required>
+                            <input type="text" id="name" class="form-control" required>
+                            <span id="NameError" class="text-danger" hidden>Invalid Name entry</span>
                         </div>
                         <div class="col-12 col-md-6">
                             <label class="form-label" for="email">Email</label>
-                            <input type="email" id="email" class="form-control mb-3" required>
+                            <input type="email" id="email" class="form-control" required>
+                            <span id="EmailError" class="text-danger" hidden>Invalid Email entry</span>
                         </div>
                     </div>
 
@@ -395,24 +397,27 @@
                     <div class="row">
                         <div class="col-12 col-md-6">
                             <label class="form-label" for="num">Mobile Number</label>
-                            <input type="tel" id="num" pattern="[0-9]{10}" maxlength="10" class="form-control mb-3" required>
+                            <input type="tel" id="num" pattern="[0-9]{10}" maxlength="10" class="form-control" required>
+                            <span id="PhoneError" class="text-danger" hidden>Invalid Phone number entry</span>
                         </div>
                         <div class="col-12 col-md-6">
                             <label class="form-label" for="qty">Quantity</label>
-                            <input type="number" id="qty" class="form-control mb-3" required>
+                            <input type="number" id="qty" class="form-control" required min="1" step="1">
+                            <span id="QuantityError" class="text-danger" hidden>Invalid Quantity Entry</span>
                         </div>
                     </div>
 
                     <div class="row">
                         <div class="col-12">
                             <label class="form-label" for="address">Delivery Address</label>
-                            <textarea id="address" class="form-control mb-3" rows="5" cols="50" required></textarea>
+                            <textarea id="address" class="form-control " rows="5" cols="50" required></textarea>
+                            <span id="AddressError" class="text-danger" hidden>Invalid Address Entry</span>
                         </div>
                     </div>
                     <div class="row">
                         <div class="col-12 col-md-6 col-lg-4">
                             <label class="form-label">Select Sweets</label>
-                            <select class="form-select" multiple>
+                            <select id="selection" class="form-select" multiple>
                                 <option>Select Sweets</option>
                                 <option>Kaju Katli</option>
                                 <option>Gulab Jamun</option>
@@ -422,19 +427,21 @@
                                 <option>Soan Papdi</option>
                             </select>
                             <p class="text-secondary">Note : Hold Shift to select multiple options</p>
+                            <span id="SelectionError" class="text-danger" hidden>No Sweets Selected</span>
                         </div>
                         <div class="col-12 col-md-6 col-lg-4">
                             <label class="form-label">Payment</label>
                             <div class="d-flex gap-3">
                                 <div class="form-check">
-                                    <input class="form-check-input" type="radio" name="payment" id="radio1">
-                                    <label class="form-check-label" for="radio1">UPI</label>
+                                    <input id="upi" class="form-check-input" type="radio" name="payment">
+                                    <label class="form-check-label" for="upi">UPI</label>
                                 </div>
                                 <div class="form-check">
-                                    <input class="form-check-input" type="radio" name="payment" id="radio2">
-                                    <label class="form-check-label" for="radio2">Cash on Delivery</label>
+                                    <input id="cashondelivery" class="form-check-input" type="radio" name="payment">
+                                    <label class="form-check-label" for="cashondelivery">Cash on Delivery</label>
                                 </div>
                             </div>
+                            <span id="PaymentError" class="text-danger" hidden>No Payment Mode Selected</span>
                             
                             
                         </div>
@@ -444,14 +451,15 @@
                 </div>
                 <br>
                 <div class="form-check ms-3">
-                    <input type="checkbox" class="form-check-input" required>
+                    <input type="checkbox" id="terms" class="form-check-input" required>
                     <label class="form-check-label">I accept to the Terms and Conditions</label>
                 </div>
+                <span id="CheckError" class="text-danger" hidden>Check Box Not Selected</span>
 
                 <br>
 
-                <button type="button" id="placeorder" class="btn btn-warning ms-3"><span class="spinner-border spinner-border-sm" hidden></span> Place Order</button>
-                <input type="reset" class="btn btn-danger ms-3">
+                <button type="button" class="btn btn-warning ms-3 mt-3" id="placeorder"><span class="spinner-border spinner-border-sm" id="hiddenspinner" hidden></span> Place Order</button>
+                <input type="reset" class="btn btn-danger ms-3 mt-3">
                 
                 
                 
@@ -467,18 +475,21 @@
 <footer class="bg-dark text-white">
     <div class="container-fluid">
         <div class="row p-3">
-            <div class="col-12 col-md-4">
+            <div class="col-12 col-md-6 col-lg-4">
                 <p>© 2026 All Rights Reserved</p>
             </div>
-            <div class="col-12 col-md-4">
+            <div class="col-12 col-md-6 col-lg-4">
                 <p>Support: support@sweetspot.com</p>
             </div>
-            <div class="col-12 col-md-4">
+            <div class="col-12 col-md-6 col-lg-4">
                 <p>Working Hours: 9 AM - 9 PM</p>
             </div>
         </div>
     </div>
 </footer>
 
+
+<script src="script.js"></script>
 </body>
 </html>
+
