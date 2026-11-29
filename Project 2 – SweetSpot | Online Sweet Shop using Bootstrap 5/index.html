@@ -292,7 +292,7 @@
                     
                 </div>
                 <div class="card-footer">
-                    <button type="button" class="btn btn-warning w-100 text-white">Apply offer : SWEET87</button> 
+                   <button type="button" class="btn btn-warning w-100 text-white" data-bs-toggle="popover" data-bs-placement="right" data-bs-title="Apply Coupon Code : SWEET87" data-bs-content="Apply the above Coupon Code to get 50% discount" data-bs-trigger="hover">Apply offer : SWEET87</button> 
                 </div>
             </div>
             
@@ -490,6 +490,9 @@
 
 
 <script src="script.js"></script>
+<script>
+    document.querySelectorAll('[data-bs-toggle="popover"]').forEach(el => new bootstrap.Popover(el));
+</script>
 </body>
 </html>
 
