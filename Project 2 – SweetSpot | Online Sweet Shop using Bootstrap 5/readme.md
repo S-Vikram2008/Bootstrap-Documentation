@@ -28,6 +28,7 @@ A responsive online sweet shop website developed using **HTML5 and Bootstrap 5.2
 Project 2 – SweetSpot | Online Sweet Shop using Bootstrap 5/
 │
 ├── index.html
+├── script.js
 ├── Question.txt
 ├── README.md
 │
