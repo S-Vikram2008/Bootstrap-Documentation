@@ -21,6 +21,9 @@ Students can enter their details, submit the form, and view their academic perfo
 ## Details Submission Form : 
 ![Details Submission Form](screenshots/detailsform.png)
 
+## Form with values entered and spinner (Loading effect) in Submit button and a dismissible alert box
+![Form with values entered](screenshots/form_values_entered.png)
+
 ## Displaying the result of the student as a table :
 ![Displaying the result as a table](screenshots/resulttable.png)
 
