@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand text-white" href="#">Student Portal</a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mynav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mynav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link text-white active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#viewresults" class="nav-link text-white">View Results</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="card">
+            <div class="card-header fw-bold fs-5 bg-danger text-white lead">Submit your details to view your results</div>
+            <div class="card-body">
+                <form>
+                    <label for="name" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="name">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email">
+                    <label for="reg" class="form-label">Register Number (8 digits):  </label>
+                    <input type="number" class="form-control" id="reg" min="0">
+                    <label for="dob" class="form-label">Date of Birth</label>
+                    <input type="date" class="form-control" id="dob">
+                    <label for="adm" class="form-label mt-4">Admit Card ID [AI1731] </label>
+                    <input type="text" class="form-control" id="adm" minlength="6" maxlength="6">
+                    <label for="code" class="form-label">School Code [12345] </label>
+                    <input type="text" class="form-control" min="0" id="code"><br>
+                    <button type="button" class="btn btn-warning" id="submit"><span class="spinner-border spinner-border-sm" id="spin" hidden></span> Submit</button>
+
+                </form>
+            </div>
+        </div>
+    </div>
+    <br>
+
+    <div class="alert alert-success alert-dismissible fade show" id="alertbox" hidden>
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        <p>Fetching student result details .... </p>
+    </div>
+
+    <div class="container" hidden id="result">
+        <h3>Your Results : </h3>
+        <table class="table table-bordered table-responsive" id="viewresults">
+            <tr>
+                <th>Subject</th>
+                <th>Progress Bar</th>
+                <th>Marks Secured</th>
+            </tr>
+            <tr>
+
+                <th>Web Programming</th>
+                <td>
+                    <div class="progress">
+                        <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width:100%">
+                            100%
+                        </div>
+                    </div>
+                </td>
+                <td id="usrmark1">100</td>
+            </tr>
+            <tr>
+                <th>Python</th>
+                <td>
+                    <div class="progress">
+                        <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" style="width:100%">
+                            100%
+                        </div>
+                    </div>
+                </td>
+                <td id="usrmark2">100</td>
+            </tr>
+            <tr>
+                <th>Data Structures in C</th>
+                <td>
+                    <div class="progress">
+                        <div class="progress-bar progress-bar-striped progress-bar-animated bg-danger" style="width:100%">
+                            100%
+                        </div>
+                    </div>
+                </td>
+                <td id="usrmark3">100</td>
+
+            </tr>
+            <tr>
+                <th>Attendance</th>
+                <td>
+                    <div class="progress">
+                        <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" style="width:100%">
+                            100%
+                        </div>
+                    </div>
+                </td>
+                <td id="usrattendance">100</td>
+            </tr>
+            <tr>
+                <th>Total</th>
+                <td>
+                    <div class="progress">
+                        <div class="progress-bar progress-bar-striped progress-bar-animated" id="totalbar">
+                        </div>
+                    </div>
+                </td>
+                <td id="usrtotal"></td>
+
+            </tr>
+            <tr>
+                <th>Average</th>
+                <td>
+                    <div class="progress">
+                        <div class="progress-bar progress-bar-striped progress-bar-animated" id="avgbar">
+                        </div>
+                    </div>
+                </td>
+                <td id="usravg"></td>
+            </tr>
+            <tr>
+                <th>Grade</th>
+                <td>
+                    <div class="progress">
+                        <div class="progress-bar progress-bar-striped progress-bar-animated" id="gradebar">
+                        </div>
+                    </div>
+                </td>
+                <td id="usrgrade"></td>
+            </tr>
+            <tr>
+                <th>Graduation</th>
+                <td>
+                    <div class="progress">
+                        <div class="progress-bar progress-bar-striped progress-bar-animated" id="graduationbar">
+                        </div>
+                    </div>
+                </td>
+                <td><span class="badge" id="usrgraduation"></span></td>
+            </tr>
+        </table>
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
